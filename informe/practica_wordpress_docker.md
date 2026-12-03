@@ -6,7 +6,7 @@
 
 ## 2. Tiempo de duración
 
-Tiempo empleado: **Pendiente de registrar (minutos).**
+Tiempo empleado: **20 minutos.**
 
 ## 3. Fundamentos
 
