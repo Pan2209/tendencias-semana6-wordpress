@@ -1,0 +1,19 @@
+# Entorno
+.env
+*.local
+
+# Registros
+*.log
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Salidas de exportación
+informe/*.pdf
+informe/*.docx
