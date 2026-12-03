@@ -72,3 +72,5 @@ Luego abre el navegador en:
 ## Informe
 
 El informe completo de la práctica se encuentra en [`informe/practica_wordpress_docker.md`](informe/practica_wordpress_docker.md), con la Figura 1 (arquitectura) y las capturas de pantalla de los pasos (Figuras 2 a 8) en `informe/img/`.
+
+Explicación en audio: [`audio-explicacion.ogg`](audio-explicacion.ogg).
